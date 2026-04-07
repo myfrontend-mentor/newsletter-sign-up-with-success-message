@@ -4,16 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
   <link rel="stylesheet" href="./styles/style.css">
   
   <title>Frontend Mentor | Newsletter sign-up form with success message</title>
-
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
 </head>
 <body>
   <main>
@@ -31,7 +29,6 @@
         <li>
           <img src="./assets/images/icon-list.svg" alt="">
           Product discovery and building what matters
-          Measuring to ensure updates are a success
         </li>
         <li>
           <img src="./assets/images/icon-list.svg" alt="">
@@ -51,12 +48,12 @@
         <button class="submit-btn">Subscribe to monthly newsletter</button>
       </form>
     </div>
-    <div class="success-message" hidden>
-      <img src="./assets/images/icon-success.svg" alt="">
-      <h2>Thanks for subscribing!</h2>
-      <p>A confirmation email has been sent to <span class="submitted-email"></span>. Please open it and click the button inside to confirm your subscription.</p>
-      <button class="dismiss-btn">Dismiss message</button>
-  </div>
   </main>
+  <div class="success-message" hidden>
+    <img src="./assets/images/icon-success.svg" alt="">
+    <h2>Thanks for subscribing!</h2>
+    <p>A confirmation email has been sent to <span class="submitted-email"></span>. Please open it and click the button inside to confirm your subscription.</p>
+    <button class="dismiss-btn">Dismiss message</button>
+  </div>
 </body>
 </html>
