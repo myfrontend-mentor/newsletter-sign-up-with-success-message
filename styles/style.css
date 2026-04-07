@@ -177,33 +177,62 @@ h2 {
 
   main {
     background: var(--secondary-bg-color);
-    /* padding: 20px; */
     border-radius: 20px;
   }
 }
 
+/*---- Success message styling---- */
+/*--- tablet & desktop ---*/
+
+@media screen and (min-width: 768px) {
+  
+  .success-message {
+    background: var(--secondary-bg-color);
+    border-radius: 30px;
+    padding: 25px 35px;
+    width: 400px;
+  }
+
+  .success-message > img {
+    width: 50px;
+    margin-top: 0px;
+  }
+
+  h2 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1;
+    margin-block: 25px;
+  }
+
+  .submitted-email {
+    color: var(--primary-bg-color);
+    font-weight: 700;
+  }
+
+  .success-message > p {
+    font-size: 14px;
+    margin-bottom: 30px;
+  }
+
+  .dismiss-btn {
+    height: 50px;
+     margin-block: 25px;
+  }
+
+}
 
 /*---- Main styling---- */
 /*--- Desktop ---*/
 
 @media screen and (min-width: 1024px) {
-  body {
-    height: 100vh;
-    background: var(--primary-bg-color);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
   main {
-    background: var(--secondary-bg-color);
     display: flex;
     flex-direction: row-reverse;
     align-items: center;
     justify-content: center;
     gap: 20px;
     padding: 20px;
-    border-radius: 20px;
   }
 
   .image-container {
