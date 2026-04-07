@@ -163,6 +163,25 @@ h2 {
   margin-bottom: 250px;
 }
 
+/*---- Main styling---- */
+/*--- Desktop ---*/
+
+@media screen and (min-width: 768px) {
+  body {
+    height: 100vh;
+    background: var(--primary-bg-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  main {
+    background: var(--secondary-bg-color);
+    /* padding: 20px; */
+    border-radius: 20px;
+  }
+}
+
 
 /*---- Main styling---- */
 /*--- Desktop ---*/
