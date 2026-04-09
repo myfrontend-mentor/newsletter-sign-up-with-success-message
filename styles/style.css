@@ -161,7 +161,7 @@ button:hover {
   padding-inline: 25px;
 }
 
-.success-message > img {
+.success-card > img {
   margin-top: 165px;
 }
 
@@ -177,8 +177,8 @@ h2 {
   font-weight: 700;
 }
 
-.success-message > p {
-  margin-bottom: 250px;
+.success-card > p {
+  margin-bottom: 290px;
 }
 
 /*---- Main styling---- */
@@ -205,13 +205,29 @@ h2 {
 @media screen and (min-width: 768px) {
   
   .success-message {
+    margin: 0 auto;
+    background: rgb(0, 0, 0, 0.5);
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+  }
+
+   .success-card {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
     background: var(--secondary-bg-color);
     border-radius: 30px;
     padding: 25px 35px;
     width: 400px;
   }
 
-  .success-message > img {
+  .success-card > img {
     width: 50px;
     margin-top: 0px;
   }
@@ -228,7 +244,7 @@ h2 {
     font-weight: 700;
   }
 
-  .success-message > p {
+  .success-card > p {
     font-size: 14px;
     margin-bottom: 30px;
   }
