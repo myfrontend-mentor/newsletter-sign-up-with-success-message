@@ -134,6 +134,20 @@ button {
   color: var(--secondary-bg-color);
   padding: 10px 20px;
   height: 60px;
+  cursor: pointer;
+}
+
+input:focus {
+  outline: none;
+  border: 2px solid var(--font-color);
+}
+
+button:active {
+  background-image: linear-gradient(to right, #FA1B53, var(--red-color), var(--red-color));
+}
+
+button:hover {
+  background-image: linear-gradient(to right, #FA1B53,var(--red-color), var(--red-color));
 }
 
 /*---- Success message styling---- */
