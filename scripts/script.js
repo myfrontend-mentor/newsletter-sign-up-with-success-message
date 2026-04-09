@@ -3,6 +3,7 @@ const email = document.getElementById("email")
 const emailError = document.querySelector(".error-message")
 const submitBtn = document.querySelector(".submit-btn")
 const dismissBtn = document.querySelector(".dismiss-btn")
+const backdropElem = document.querySelector(".success-message")
 
 
 function validateEmail(email) {
@@ -29,7 +30,7 @@ function handleSubmit(event) {
 
   if (emailErrorMessage === "") {
     document.querySelector("main").setAttribute("hidden", "")
-    document.querySelector(".success-message").removeAttribute("hidden")
+    backdropElem.removeAttribute("hidden")
     document.querySelector(".submitted-email").textContent = email
   }
 }
@@ -37,9 +38,20 @@ function handleSubmit(event) {
 function handleDismiss(event) {
   event.preventDefault()
   document.querySelector("main").removeAttribute("hidden")
-  document.querySelector(".success-message").setAttribute("hidden", "")
+  backdropElem.setAttribute("hidden", "")
   email.value = ""
+}
+
+function handleBackdropDismiss(event) {
+  const successCardElem = document.querySelector(".success-card")
+  if (!successCardElem.contains(event.target)) {
+    document.querySelector("main").removeAttribute("hidden")
+    backdropElem.setAttribute("hidden", "")
+    email.value = ""
+  }
+  console.log(event.target)
 }
 
 form.addEventListener("submit", handleSubmit)
 dismissBtn.addEventListener("click", handleDismiss)
+backdropElem.addEventListener("click", handleBackdropDismiss)
