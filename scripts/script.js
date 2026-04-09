@@ -34,4 +34,12 @@ function handleSubmit(event) {
   }
 }
 
+function handleDismiss(event) {
+  event.preventDefault()
+  document.querySelector("main").removeAttribute("hidden")
+  document.querySelector(".success-message").setAttribute("hidden", "")
+  email.value = ""
+}
+
 form.addEventListener("submit", handleSubmit)
+dismissBtn.addEventListener("click", handleDismiss)
