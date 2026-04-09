@@ -119,6 +119,7 @@ form label {
   font-weight: 700;
 }
 
+
 input {
   border: 1px solid var(--font-color);
   border-radius: 8px;
@@ -152,6 +153,17 @@ button:active {
 
 button:hover {
   background-image: linear-gradient(to right, #FA1B53,var(--red-color), var(--red-color));
+}
+
+.error-message {
+  font-size: 14px;
+  color: var(--red-color);
+}
+
+input:invalid {
+  border: 1px solid var(--red-color);
+  color: var(--red-color);
+  background: #fee0e1;
 }
 
 /*---- Success message styling---- */

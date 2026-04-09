@@ -37,6 +37,7 @@ function dismissalLogic() {
   document.querySelector("main").removeAttribute("hidden")
   backdropElem.setAttribute("hidden", "")
   email.value = ""
+  document.querySelector(".error-message").textContent = ""
 }
 
 function handleDismiss(event) {
