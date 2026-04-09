@@ -26,30 +26,29 @@ function handleSubmit(event) {
 
   if (emailErrorMessage) {
     emailError.textContent = emailErrorMessage
-  }
-
-  if (emailErrorMessage === "") {
+  } else {
     document.querySelector("main").setAttribute("hidden", "")
     backdropElem.removeAttribute("hidden")
     document.querySelector(".submitted-email").textContent = email
   }
 }
 
-function handleDismiss(event) {
-  event.preventDefault()
+function dismissalLogic() {
   document.querySelector("main").removeAttribute("hidden")
   backdropElem.setAttribute("hidden", "")
   email.value = ""
 }
 
+function handleDismiss(event) {
+  event.preventDefault()
+  dismissalLogic()
+}
+
 function handleBackdropDismiss(event) {
   const successCardElem = document.querySelector(".success-card")
   if (!successCardElem.contains(event.target)) {
-    document.querySelector("main").removeAttribute("hidden")
-    backdropElem.setAttribute("hidden", "")
-    email.value = ""
+    dismissalLogic()
   }
-  console.log(event.target)
 }
 
 form.addEventListener("submit", handleSubmit)
